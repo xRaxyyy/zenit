@@ -1,5 +1,7 @@
 # Zenit
 
+Website: https://xraxyyy.github.io/zenit/
+
 Live stand van de zon en maan, zonsopkomst en zonsondergang, en de langste en kortste dag van het jaar. Alles wordt in de browser berekend, zonder API-keys.
 
 - Hemel met zon, maan en sterren op hun werkelijke plek, een 24-uursschuif en een richtkruis
